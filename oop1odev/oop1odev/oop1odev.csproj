@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{6652DBC5-A44F-4628-9DDD-1E506F5EDF2F}</ProjectGuid>
+    <ProjectGuid>{94D972B7-3980-45E9-B939-8FBD1E2A2D89}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>oop1odev</RootNamespace>
     <AssemblyName>oop1odev</AssemblyName>
